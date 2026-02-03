@@ -1,0 +1,16 @@
+SECTION-A
+Q1. A character array is an array used to store characters.
+Eg- char name[]="pari"
+
+Q2. the null character marks the end of string in character array.
+Q3.It may print garbage values.
+Q4.Character array                 string class
+   fixed size                       dynamic size
+   uses null character              no need of null character
+   eg-char ch[10]="pari"            string str="pari"
+Q5.9 elements + null character.
+
+SECTION-B
+1. Hello
+2. (space)
+3. 012
